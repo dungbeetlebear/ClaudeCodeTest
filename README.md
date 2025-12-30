@@ -1,0 +1,2 @@
+# ClaudeCodeTest
+测试Claude协助github写代码的功能
